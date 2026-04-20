@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Friction Blocker",
+  "description": "Intercepts typed YouTube visits and adds a friction screen before continuing.",
+  "version": "0.1.0",
+  "permissions": [
+    "storage",
+    "webNavigation",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://youtube.com/*",
+    "*://www.youtube.com/*",
+    "*://m.youtube.com/*",
+    "*://youtu.be/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  }
+}

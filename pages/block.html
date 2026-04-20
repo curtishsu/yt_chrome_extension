@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Friction Blocker</title>
+    <link rel="stylesheet" href="block.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel" aria-labelledby="headline">
+        <p class="eyebrow">Pause</p>
+        <h1 id="headline">Do you need to lock in?</h1>
+        <div class="stats" aria-live="polite">
+          <article class="stat-card">
+            <p class="stat-label">Number of times you've tried to go to YouTube today</p>
+            <p class="stat-value" id="attempt-count">0</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Number of times you've gone to YouTube today</p>
+            <p class="stat-value" id="proceed-count">0</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <button id="proceed-button" class="proceed-button" type="button">
+      Proceed to YouTube
+    </button>
+
+    <script src="../src/url-utils.js"></script>
+    <script src="../src/storage.js"></script>
+    <script src="block.js"></script>
+  </body>
+</html>
